@@ -40,12 +40,6 @@ swap in your real renders (any resolution, mp4 format recommended for broadest b
 
 ---
 
-## Don't forget
-
-Open `index.html` and search for **"MY ROLE"** — there's a placeholder paragraph there
-that needs your real, specific contribution to the project before this goes out to anyone.
-It's intentionally left unfinished; see the dashed amber border around it.
-
 ## File structure
 
 ```
